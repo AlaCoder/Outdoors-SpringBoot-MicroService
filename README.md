@@ -1,3 +1,24 @@
+# Outdoor Adventures Platform · Spring Boot Microservices
+
+> **My contribution (Ala Daas):** team project at ESPRIT (March to May 2025). I designed and built the **Formation-Service** microservice end to end, plus its Angular pages ([front-end repo](https://github.com/AlaCoder/Outdoor-Angular)).
+
+## Formation-Service, what I built
+
+Training-course management for the platform, as an independent Spring Boot microservice registered in **Eureka** and calling the User-Service through **OpenFeign**.
+
+- **REST API** (`/api/formations`, `/api/categories`, `/api/reservations`, `/api/reviews`, `/api/sponsors`, `/api/youtube`): full CRUD, reservation workflow (confirm, cancel), participant and trainer views, statistics endpoint
+- **Integrations**: YouTube Data API (course videos), Hugging Face (AI-generated and improved course descriptions, sponsor suggestions), Cloudinary (image uploads with multipart requests)
+- **Data**: JPA entities Formation, Categorie, Reservation, Review, Sponsor on MySQL, DTOs for requests and responses
+- **API docs**: OpenAPI / Swagger UI (springdoc)
+
+**Stack:** Java 17 · Spring Boot · Spring Cloud (Eureka, OpenFeign) · Spring Data JPA · MySQL · WebFlux client · Lombok · OpenAPI · Angular
+
+Code: [`Formation-Service/`](Formation-Service)
+
+---
+
+*Original team README below.*
+
 # 🛠️ Backend Microservices Project - README
 
 ## 🚀 Outdoor Adventures Platform - Backend Microservices
